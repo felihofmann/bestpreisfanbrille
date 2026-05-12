@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best-Preis Optik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="bpo-logo.svg" alt="Best-Preis Optik" class="logo-img">
+      </a>
+
+      <button class="hamburger" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#">ANGEBOTE</a></li>
+          <li><a href="#">SEHBRILLEN</a></li>
+          <li><a href="#">SONNENBRILLEN</a></li>
+          <li><a href="#">SERVICE</a></li>
+          <li><a href="#">ÜBER UNS</a></li>
+          <li><a href="#">PARTNER WERDEN</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="tel:08007244450" class="nav-btn nav-btn--outline">0800 7244450</a>
+          <a href="#" class="nav-btn nav-btn--filled">OPTIKERSUCHE</a>
+          <a href="#" class="nav-login" aria-label="Login">
+            <span class="login-circle">
+              <img src="login.svg" alt="Login" class="login-icon">
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-headline">DAS IST DOCH MAL EIN ASTREINER AUFSETZER.</h1>
+        <p class="hero-subheadline">Diesen Sommer haben wir alle die deutsche Brille auf – die deutsche Sonnenbrille! Jetzt bei allen Best-Preis-Paketen inklusive.</p>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="image-2.png" alt="Person mit Sonnenbrille" class="hero-image">
+        <div class="hero-badge">
+          <img src="image-7.png" alt="Badge Hintergrund" class="badge-bg">
+          <div class="badge-text">
+            <span>ALLE BEST-PREIS-<br>PAKETE INKLUSIVE<br>FAN-BRILLE</span>
+            <sup>*</sup>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Bar -->
+    <div class="cta-bar">
+      <p class="cta-text">Sichern Sie sich unsere stylische Fan-Brille,<br class="cta-br"> den perfekten Rahmen für jedes Spiel!</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn--primary">TERMIN BUCHEN</a>
+        <a href="#" class="btn btn--outline">OPTIKERSUCHE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal Text -->
+  <section class="legal">
+    <div class="legal-inner">
+      <p class="legal-text">
+        <sup>*</sup> Im Best-Preis-Paket inklusive: 1 Fan-Brille und 1 Trend-Markenfassung im Wert von mindestens 48,– €(Paketpreis für 1 Fan-Brille und 1 Trend-Markenfassung) + 2 Brillengläser. Reguläre Hauspreise je Glastyp: Gleitsicht (Komfort 1.5 = 450,– € / Premium 1.5 = 650,– € / Premium Extra 1.6 = 800,– €), Einstärken (Komfort 1.5 = 250,– € / Premium 1.5 = 300,– € / Premium Extra 1.6 = 450,– €), Nahkomfort (Komfort 1.5 = 350,– € / Premium 1.5 = 400,– € / Premium Extra 1.6 = 500,– €). Stärkenbereich ± 6 dpt, Gleitsicht + Nahkomfort Add. 3,0. Abbildung beispielhaft. Fan-Brille nur im Aktionszeitraum 01.06.2026 – 31.07.2026 und solange der Vorrat reicht.
+      </p>
+    </div>
+  </section>
+
+  <!-- Deal Section -->
+  <section class="deal">
+    <h2 class="deal-headline">JETZT BEST-PREIS-DEAL MIT FAN-BRILLE SICHERN!</h2>
+    <div class="deal-cards">
+      <img src="image-8.png" alt="Best-Preis-Pakete: Fern- oder Nahbrille, Gleitsichtbrille, Nahkomfortbrille" class="deal-image">
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+    hamburger.addEventListener('click', () => {
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+      hamburger.classList.toggle('active');
+      navMenu.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
